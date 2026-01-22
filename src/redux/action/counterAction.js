@@ -1,4 +1,4 @@
-export const INCREMENT = 'INCREMENT';
+export const INCREMENT = 'INCREMENT with hoang';
 
 export const DECREMENT = 'DECREMENT';
 
